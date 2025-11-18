@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BItSide</string>
+    <string name="enter_decimal">Enter Decimal Number</string>
+    <string name="binary">Binary</string>
+    <string name="twos_complement">Two\'s Complement (8-bit)</string>
+    <string name="ieee754">IEEE-754 Single Precision</string>
+    <string name="hexadecimal">Hexadecimal</string>
+    <string name="developer">Developed by Pranav</string>
+    <string name="ieee_754_single_precision">IEEE-754 SINGLE PRECISION</string>
+    <string name="two_s_complement_8_bit">TWO\'S COMPLEMENT (8-BIT)</string>
+    <string name="type_a_number">Type a number...</string>
+    <string name="enter_decimal_number">ENTER DECIMAL NUMBER</string>
+    <string name="number_conversion_lab">Number Conversion Lab</string>
+    <string name="bitside">BitSide</string>
+</resources>
